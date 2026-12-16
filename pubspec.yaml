@@ -1,0 +1,48 @@
+name: novum_eye
+description: "The companion app for Novum Eye smart glasses."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.12.0
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.5.0
+  flutter_blue_plus: ^2.3.16
+  flutter_secure_storage: ^11.2.0
+  shared_preferences: ^2.5.6
+  path_provider: ^2.1.6
+  record: ^7.2.0
+  just_audio: ^0.10.6
+  video_player: ^2.9.2
+  http: ^1.6.0
+  permission_handler: ^13.0.2
+  intl: ^0.20.2
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/novum-logo.png
+    - assets/media/simulator_frame.png
+    - assets/media/simulator_clip.mp4
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-400.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-500.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-600.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-700.ttf
+          weight: 700
